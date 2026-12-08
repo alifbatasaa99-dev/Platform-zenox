@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#090d1c">
+<title>ZENOX WORLD</title>
+<style>
+:root{--bg:#090d1c;--panel:#111a30;--panel2:#17233d;--line:#263653;--text:#f4f7ff;--muted:#9aa9c5;--blue:#5b8cff;--cyan:#4de0e5;--purple:#9872ff;--gold:#ffd36b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#26376b 0,transparent 34%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;min-height:100vh}button{font:inherit;cursor:pointer;border:0;color:inherit}.app{display:flex;min-height:100vh}.sidebar{width:238px;background:#0c1325;border-right:1px solid var(--line);padding:22px 15px;display:flex;flex-direction:column;gap:20px;position:fixed;inset:0 auto 0 0;z-index:5}.brand{display:flex;align-items:center;gap:10px;padding:4px 8px 18px}.logo{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;font-weight:1000;font-size:20px;box-shadow:0 8px 24px #5b8cff55}.brand b{font-size:17px;letter-spacing:1.4px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;margin-top:2px}.nav-label{color:#71809e;font-size:10px;font-weight:800;letter-spacing:1.7px;padding:0 11px}.nav{display:grid;gap:6px}.nav button{background:transparent;text-align:left;padding:12px;border-radius:12px;color:#aebbd3;display:flex;gap:12px;align-items:center;font-weight:650}.nav button.active,.nav button:hover{background:linear-gradient(90deg,#243d70,#192947);color:white}.nav .ico{width:20px;text-align:center;font-size:17px}.side-bottom{margin-top:auto;background:linear-gradient(145deg,#182b50,#171d39);border:1px solid #30456d;padding:14px;border-radius:16px}.side-bottom b{font-size:13px}.side-bottom p{font-size:11px;color:var(--muted);line-height:1.5}.side-bottom button{background:var(--blue);padding:9px 12px;border-radius:10px;font-size:11px;font-weight:800;width:100%}.main{margin-left:238px;width:calc(100% - 238px);padding:22px 30px 55px;max-width:1600px}.topbar{display:flex;align-items:center;gap:15px;margin-bottom:25px}.search{flex:1;max-width:570px;position:relative}.search input{width:100%;background:#111a2e;border:1px solid var(--line);border-radius:13px;padding:13px 16px 13px 43px;color:white;outline:none}.search span{position:absolute;left:15px;top:11px;color:var(--muted)}.top-actions{margin-left:auto;display:flex;align-items:center;gap:10px}.coin{background:#18243d;border:1px solid #34496d;padding:10px 13px;border-radius:12px;color:var(--gold);font-weight:850;font-size:13px}.avatar-mini{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#ffd36b,#e88758);display:grid;place-items:center;color:#20243b;font-weight:900}.page{display:none}.page.active{display:block}.welcome{display:flex;justify-content:space-between;align-items:center;margin:8px 0 20px}.eyebrow{color:var(--cyan);font-size:11px;font-weight:900;letter-spacing:2px}.welcome h1{font-size:clamp(25px,4vw,38px);margin:7px 0}.welcome p{color:var(--muted);margin:0}.hero{background:linear-gradient(105deg,#182d57 0%,#242b60 54%,#432d73 100%);border:1px solid #43558c;border-radius:22px;min-height:260px;padding:28px;display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#6c8fff22;right:8%;top:-100px}.hero-copy{z-index:1;align-self:center}.hero h2{font-size:clamp(26px,4vw,42px);line-height:1.08;margin:10px 0}.hero p{color:#c1cce4;max-width:430px;line-height:1.6;font-size:13px}.primary{background:linear-gradient(100deg,#65a0ff,#7868ff);padding:12px 18px;border-radius:12px;font-weight:850;box-shadow:0 8px 22px #4b7eff44}.secondary{background:#263756;border:1px solid #405477;padding:11px 16px;border-radius:12px;font-weight:750}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.hero-art{z-index:1;min-height:210px;position:relative}.hero-art canvas{width:100%;height:100%;display:block}.section-head{display:flex;align-items:end;justify-content:space-between;margin:27px 0 14px}.section-head h3{margin:0;font-size:18px}.section-head small{color:var(--muted)}.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.game-card{background:var(--panel);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:.2s}.game-card:hover{transform:translateY(-3px);border-color:#5579c2}.thumb{height:145px;position:relative;display:grid;place-items:center;overflow:hidden}.thumb:before,.thumb:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}.thumb:before{width:180px;height:180px;background:#ffffff18;right:-35px;top:-85px}.thumb .emoji{font-size:62px;filter:drop-shadow(0 12px 8px #0005);z-index:1}.tag{position:absolute;left:12px;top:12px;background:#0a1227c9;border:1px solid #ffffff35;padding:5px 8px;border-radius:7px;font-size:9px;font-weight:900;letter-spacing:.7px}.card-info{padding:13px}.card-info h4{margin:0 0 6px;font-size:14px}.card-info p{margin:0;color:var(--muted);font-size:11px}.card-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:13px;color:#c2cee3;font-size:11px}.play-small{background:#253d69;padding:8px 13px;border-radius:9px;font-weight:800;font-size:11px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.stat{background:#111a2e;border:1px solid var(--line);padding:15px;border-radius:14px}.stat strong{font-size:21px}.stat span{display:block;color:var(--muted);font-size:11px;margin-top:4px}.page-title{font-size:27px;margin:8px 0}.sub{color:var(--muted);font-size:13px;margin:0 0 22px}.profile-layout{display:grid;grid-template-columns:300px 1fr;gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}.profile-card{text-align:center}.big-avatar{height:180px;border-radius:16px;background:linear-gradient(145deg,#273d70,#30295f);display:grid;place-items:center;margin-bottom:16px}.big-avatar canvas{width:100%;height:100%}.profile-card h3{margin:5px}.profile-card p{color:var(--muted);font-size:12px}.profile-card button{margin-top:12px}.profile-details{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.detail{background:#17233b;border-radius:12px;padding:15px}.detail small{color:var(--muted);display:block;margin-bottom:7px}.detail b{font-size:15px}.avatar-editor{display:grid;grid-template-columns:1fr 1fr;gap:20px}.avatar-stage{height:360px;background:linear-gradient(145deg,#182c52,#26234d);border-radius:16px;overflow:hidden}.avatar-stage canvas{width:100%;height:100%}.control-group{margin:15px 0}.control-group label{display:block;color:var(--muted);font-size:12px;margin-bottom:9px}.swatches{display:flex;gap:9px;flex-wrap:wrap}.swatch{width:33px;height:33px;border-radius:10px;border:2px solid #ffffff30}.swatch.selected{outline:2px solid white;outline-offset:2px}.game-detail{display:grid;grid-template-columns:1fr 1fr;gap:20px}.game-cover{min-height:260px;border-radius:18px;display:grid;place-items:center;font-size:100px}.game-detail h2{font-size:30px;margin:8px 0}.game-detail p{color:var(--muted);line-height:1.7;font-size:13px}.play-area{height:420px;background:#101b2e;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}.play-area canvas{width:100%;height:100%;display:block}.game-hud{position:absolute;left:14px;top:14px;background:#081222bb;padding:9px 12px;border-radius:10px;font-size:12px}.mobile-controls{display:none;position:absolute;bottom:18px;left:18px;right:18px;justify-content:space-between;align-items:end;pointer-events:none}.joystick{width:122px;height:122px;position:relative;pointer-events:auto;touch-action:none;display:grid;place-items:center}.joy-base{position:absolute;inset:0;border-radius:50%;background:#09142688;border:2px solid #ffffff55;box-shadow:inset 0 0 22px #0006,0 5px 20px #0005;backdrop-filter:blur(5px)}.joy-knob{position:absolute;width:53px;height:53px;border-radius:50%;background:linear-gradient(145deg,#ffffffdd,#9bb8e8cc);border:2px solid #ffffffaa;box-shadow:0 4px 12px #0008;transform:translate(0,0)}.jump-button{pointer-events:auto;width:72px;height:72px;border-radius:50%;background:linear-gradient(145deg,#ffdb78,#f39a38);border:3px solid #fff9;color:#382b19;font-size:27px;font-weight:1000;box-shadow:0 5px 0 #a95c27,0 8px 20px #0006;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0}.jump-button small{font-size:9px;letter-spacing:1px}.jump-button:active{transform:translateY(3px);box-shadow:0 2px 0 #a95c27}.empty{padding:40px;text-align:center;color:var(--muted)}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#243a60;border:1px solid #5473a8;padding:11px 17px;border-radius:12px;z-index:20;display:none;font-size:13px;box-shadow:0 10px 35px #0008}.mobile-nav{display:none}
+@media(max-width:900px){.sidebar{width:205px}.main{margin-left:205px;width:calc(100% - 205px);padding:18px}.games{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:1fr .7fr}.profile-layout{grid-template-columns:1fr}.profile-details{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.sidebar{display:none}.main{margin:0;width:100%;padding:15px 14px 90px}.topbar{margin-bottom:18px}.search{max-width:none}.top-actions .coin{font-size:11px;padding:9px}.welcome{align-items:flex-start}.welcome p{font-size:12px}.hero{grid-template-columns:1fr;padding:22px;min-height:0}.hero-art{height:150px;min-height:150px}.hero h2{font-size:29px}.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.thumb{height:112px}.thumb .emoji{font-size:48px}.card-info{padding:10px}.card-info h4{font-size:12px}.card-info p{font-size:10px}.card-bottom{font-size:9px}.play-small{padding:7px 9px}.stats{gap:8px}.stat{padding:11px}.stat strong{font-size:17px}.stat span{font-size:9px}.avatar-editor,.game-detail{grid-template-columns:1fr}.avatar-stage{height:270px}.game-cover{min-height:180px}.profile-details{gap:8px}.panel{padding:15px}.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#0c1325f5;border-top:1px solid var(--line);z-index:8;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom))}.mobile-nav button{background:none;color:#9baaca;font-size:9px;display:grid;gap:4px;justify-items:center;min-width:52px}.mobile-nav button span{font-size:19px}.mobile-nav button.active{color:#80aaff}.play-area{height:390px}.mobile-controls{display:flex}}
+
+.auth-gate{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 80% 10%,#273e78 0,transparent 35%),#080d1b;display:flex;align-items:center;justify-content:center;padding:22px;overflow:auto}
+.auth-shell{width:min(100%,460px);background:linear-gradient(160deg,#14213b,#10182b 65%);border:1px solid #34496d;border-radius:25px;padding:28px;box-shadow:0 25px 90px #0009}
+.auth-brand{display:flex;align-items:center;gap:12px;margin-bottom:25px}.auth-logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#65a0ff,#7868ff);display:grid;place-items:center;font-size:24px;font-weight:1000}.auth-brand b{font-size:19px;letter-spacing:1.2px}.auth-brand small{display:block;color:#9aa9c5;font-size:10px;letter-spacing:2px;margin-top:3px}
+.auth-screen{display:none}.auth-screen.active{display:block}.auth-shell h1{font-size:28px;margin:5px 0 9px}.auth-desc{color:#aab8d2;font-size:13px;line-height:1.6;margin:0 0 21px}.auth-field{display:block;margin:14px 0}.auth-field span{display:block;color:#c4d0e5;font-size:12px;font-weight:700;margin-bottom:7px}.auth-field input,.auth-field select{width:100%;background:#0b1427;border:1px solid #34496d;color:white;padding:13px 14px;border-radius:11px;outline:none;font:inherit}.auth-field input:focus,.auth-field select:focus{border-color:#6c9bff}.auth-submit{width:100%;padding:14px;border-radius:12px;background:linear-gradient(100deg,#65a0ff,#7868ff);font-weight:900;margin-top:10px}.auth-secondary{width:100%;padding:12px;border-radius:12px;background:#202f4d;border:1px solid #3a4d70;font-weight:750;margin-top:10px}.auth-foot{color:#8292b0;font-size:11px;line-height:1.5;margin-top:17px;text-align:center}.auth-link{color:#83aaff;background:none;padding:8px;font-weight:800}.auth-error{display:none;color:#ffaaaa;background:#572b3b55;border:1px solid #a84b65;padding:10px;border-radius:10px;font-size:12px;margin:12px 0}.auth-check{display:flex;gap:9px;align-items:flex-start;color:#b7c4da;font-size:11px;line-height:1.5;margin:14px 0}.auth-check input{margin-top:2px;accent-color:#6c91ff}.auth-topline{display:flex;align-items:center;justify-content:space-between;color:#8da4ca;font-size:11px;margin-bottom:18px}.auth-back{background:none;color:#9fbaff;font-weight:800;padding:6px}
+@media(max-width:480px){.auth-gate{padding:13px}.auth-shell{padding:22px 19px;border-radius:20px}.auth-shell h1{font-size:25px}}
+</style>
+</head>
+<body>
+
+<div class="auth-gate" id="authGate"><div class="auth-shell">
+<div class="auth-brand"><div class="auth-logo">Z</div><div><b>ZENOX WORLD</b><small>PLAY • CREATE • EXPLORE</small></div></div>
+<section class="auth-screen active" id="authWelcome"><div class="eyebrow">WELCOME TO YOUR UNIVERSE</div><h1>Dunia barumu dimulai di sini.</h1><p class="auth-desc">Buat akun ZENOX WORLD atau masuk untuk melanjutkan petualanganmu.</p><button class="auth-submit" onclick="authShow('authSignup')">Buat Akun</button><button class="auth-secondary" onclick="authShow('authLogin')">Masuk ke Akun</button><p class="auth-foot">Dengan melanjutkan, kamu menyetujui Ketentuan Layanan dan Kebijakan Privasi ZENOX WORLD versi prototipe.</p></section>
+<section class="auth-screen" id="authSignup"><div class="auth-topline"><button class="auth-back" onclick="authShow('authWelcome')">← Kembali</button><span>BUAT AKUN</span></div><h1>Buat akun</h1><p class="auth-desc">Isi informasi dasar untuk membuat identitas pemainmu.</p><div class="auth-error" id="signupError"></div>
+<label class="auth-field"><span>Tanggal lahir</span><input id="signupDob" type="date" required></label>
+<label class="auth-field"><span>Nama pengguna</span><input id="signupUsername" maxlength="20" placeholder="Contoh: ZenoxPlayer" autocomplete="username"></label>
+<label class="auth-field"><span>Kata sandi</span><input id="signupPassword" type="password" minlength="8" placeholder="Minimal 8 karakter" autocomplete="new-password"></label>
+<label class="auth-field"><span>Konfirmasi kata sandi</span><input id="signupConfirm" type="password" minlength="8" placeholder="Ulangi kata sandi" autocomplete="new-password"></label>
+<label class="auth-field"><span>Gender (opsional)</span><select id="signupGender"><option value="">Tidak ingin menyebutkan</option><option>Laki-laki</option><option>Perempuan</option><option>Lainnya</option></select></label>
+<label class="auth-check"><input type="checkbox" id="signupAgree"><span>Saya menyetujui Ketentuan Layanan dan Kebijakan Privasi ZENOX WORLD.</span></label>
+<button class="auth-submit" onclick="createLocalAccount()">Lanjutkan</button><p class="auth-foot">Jangan gunakan kata sandi yang sama dengan akun penting milikmu.</p></section>
+<section class="auth-screen" id="authLogin"><div class="auth-topline"><button class="auth-back" onclick="authShow('authWelcome')">← Kembali</button><span>LOGIN PEMAIN</span></div><h1>Selamat datang kembali</h1><p class="auth-desc">Masuk menggunakan nama pengguna dan kata sandimu.</p><div class="auth-error" id="loginError"></div>
+<label class="auth-field"><span>Nama pengguna</span><input id="loginUsername" placeholder="Nama pengguna" autocomplete="username"></label><label class="auth-field"><span>Kata sandi</span><input id="loginPassword" type="password" placeholder="Kata sandi" autocomplete="current-password"></label>
+<button class="auth-submit" onclick="loginLocalAccount()">Masuk</button><p class="auth-foot">Belum punya akun? <button class="auth-link" onclick="authShow('authSignup')">Buat akun</button></p><p class="auth-foot">Pemulihan kata sandi belum tersedia pada prototipe ini.</p></section>
+</div></div>
+\n<div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="logo">Z</div><div><b>ZENOX WORLD</b><small>PLAY • CREATE • EXPLORE</small></div></div>
+  <div class="nav-label">MENU UTAMA</div>
+  <nav class="nav">
+    <button class="active" data-page="home"><span class="ico">⌂</span>Beranda</button>
+    <button data-page="discover"><span class="ico">◈</span>Temukan Game</button>
+    <button data-page="avatar"><span class="ico">♟</span>Avatar</button>
+    <button data-page="profile"><span class="ico">◎</span>Profil Saya</button>
+  </nav>
+  <div class="nav-label">LAINNYA</div>
+  <nav class="nav"><button data-page="create"><span class="ico">✚</span>Create <small style="margin-left:auto;color:#8fa5cc">SOON</small></button><button data-page="market"><span class="ico">◇</span>Marketplace <small style="margin-left:auto;color:#8fa5cc">SOON</small></button></nav>
+  <div class="side-bottom"><b>🚀 Dunia baru menunggu!</b><p>Jelajahi game seru dan temukan pengalaman baru di ZENOX WORLD.</p><button onclick="showPage('discover')">Jelajahi sekarang</button></div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <div class="search"><span>⌕</span><input id="searchInput" placeholder="Cari game..." autocomplete="off"></div>
+    <div class="top-actions"><div class="coin">🪙 <span id="coinCount">250</span> ZC</div><div class="avatar-mini" id="topAvatar">Z</div></div>
+  </header>
+
+  <section class="page active" id="home">
+    <div class="welcome"><div><div class="eyebrow">WELCOME TO YOUR UNIVERSE</div><h1>Halo, <span id="homeUsername">Player</span>! 👋</h1><p>Dunia game tanpa batas dimulai dari sini.</p></div></div>
+    <div class="hero">
+      <div class="hero-copy"><div class="eyebrow">YOUR NEXT ADVENTURE</div><h2>Temukan dunia<br>yang baru.</h2><p>Mainkan pengalaman seru, jelajahi dunia 3D, dan jadilah bagian dari ZENOX WORLD.</p><div class="hero-buttons"><button class="primary" onclick="launchGame('island')">▶ Main Sekarang</button><button class="secondary" onclick="showPage('discover')">Jelajahi Game</button></div></div>
+      <div class="hero-art"><canvas id="heroCanvas"></canvas></div>
+    </div>
+    <div class="section-head"><h3>⭐ Game Pilihan</h3><small>Game pilihan untukmu</small></div>
+    <div class="games" id="featuredGames"></div>
+    <div class="stats"><div class="stat"><strong>3</strong><span>Game demo tersedia</span></div><div class="stat"><strong>3D</strong><span>Browser game world</span></div><div class="stat"><strong>∞</strong><span>Petualangan baru</span></div></div>
+  </section>
+
+  <section class="page" id="discover">
+    <div class="eyebrow">GAME LIBRARY</div><h1 class="page-title">Temukan Game</h1><p class="sub">Pilih dunia dan mulai petualanganmu.</p>
+    <div class="games" id="allGames"></div>
+  </section>
+
+  <section class="page" id="avatar">
+    <div class="eyebrow">CHARACTER STUDIO</div><h1 class="page-title">Avatar Saya</h1><p class="sub">Atur tampilan karakter ZENOX WORLD milikmu.</p>
+    <div class="panel avatar-editor"><div class="avatar-stage"><canvas id="avatarCanvas"></canvas></div><div><h3>Customize Character</h3><p class="sub">Pilih warna badan avatarmu.</p><div class="control-group"><label>Warna badan</label><div class="swatches" id="bodyColors"></div></div><div class="control-group"><label>Warna celana</label><div class="swatches" id="legColors"></div></div><div class="control-group"><label>Warna kepala</label><div class="swatches" id="headColors"></div></div><button class="primary" onclick="saveAvatar()">Simpan Avatar</button></div></div>
+  </section>
+
+  <section class="page" id="profile">
+    <div class="eyebrow">PLAYER PROFILE</div><h1 class="page-title">Profil Saya</h1><p class="sub">Informasi akun lokal ZENOX WORLD.</p>
+    <div class="profile-layout"><div class="panel profile-card"><div class="big-avatar"><canvas id="profileCanvas"></canvas></div><h3 id="profileUsername">Player_Zenox</h3><p>Member ZENOX WORLD</p><button class="secondary" onclick="showPage('avatar')">✎ Edit Avatar</button><button class="auth-secondary" onclick="signOutLocal()">Keluar Akun</button></div><div class="panel"><h3>Statistik Pemain</h3><div class="profile-details"><div class="detail"><small>🪙 Z-Coins</small><b id="profileCoins">250</b></div><div class="detail"><small>🎮 Game dimainkan</small><b id="playedCount">0</b></div><div class="detail"><small>🏅 Rank</small><b>New Player</b></div><div class="detail"><small>📅 Bergabung</small><b id="joinDate">Hari ini</b></div></div><div style="margin-top:22px"><h3>Aktivitas</h3><p class="sub" id="activityText">Selamat datang di ZENOX WORLD! Mulai mainkan game pertamamu.</p></div></div></div>
+  </section>
+
+  <section class="page" id="create"><div class="eyebrow">CREATOR STUDIO</div><h1 class="page-title">Create</h1><div class="panel"><h2>🛠️ Creator Studio sedang disiapkan</h2><p class="sub">Tahap berikutnya akan menghadirkan editor dunia 3D agar pemain bisa membangun game mereka sendiri.</p><button class="primary" onclick="toast('Creator Studio direncanakan untuk tahap berikutnya!')">Coming Soon</button></div></section>
+  <section class="page" id="market"><div class="eyebrow">MARKETPLACE</div><h1 class="page-title">Marketplace</h1><div class="panel"><h2>🛍️ Marketplace segera hadir</h2><p class="sub">Nantinya kamu bisa menemukan item, aksesori, dan skin untuk avatar.</p><button class="primary" onclick="toast('Marketplace akan hadir di tahap selanjutnya!')">Coming Soon</button></div></section>
+
+  <section class="page" id="play">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:13px"><div><div class="eyebrow">NOW PLAYING</div><h1 class="page-title" id="playTitle">Island Adventure</h1></div><button class="secondary" onclick="showPage('discover')">✕ Keluar</button></div>
+    <div class="play-area"><canvas id="gameCanvas"></canvas><div class="game-hud" id="gameHud">Island Adventure • WASD / tombol</div><div class="mobile-controls">
+  <div class="joystick" id="joystick"><div class="joy-base"></div><div class="joy-knob" id="joyKnob"></div></div>
+  <button class="jump-button" id="jumpBtn">↑<small>JUMP</small></button>
+</div></div>
+    <p class="sub" id="gameInstructions" style="margin-top:12px">Gerakkan karakter dengan tombol WASD atau tombol layar. Jelajahi pulau 3D!</p>
+  </section>
+</main>
+</div>
+<nav class="mobile-nav">
+<button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="discover"><span>◈</span>Discover</button><button data-page="avatar"><span>♟</span>Avatar</button><button data-page="profile"><span>◎</span>Profile</button><button data-page="create"><span>✚</span>Create</button>
+</nav>
+<div class="toast" id="toast"></div>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+const $=s=>document.querySelector(s);
+const games=[
+{id:'island',name:'Island Adventure',desc:'Jelajahi pulau tropis dan temukan tempat rahasia.',emoji:'🏝️',color:'linear-gradient(135deg,#1a9b9a,#2363a6)',tag:'ADVENTURE',players:'128',instructions:'Jelajahi pulau 3D. Gunakan WASD atau tombol layar untuk bergerak.'},
+{id:'obby',name:'Sky Obby',desc:'Uji kemampuanmu melewati platform di langit.',emoji:'🌈',color:'linear-gradient(135deg,#7c5ce8,#e36db7)',tag:'OBBY',players:'86',instructions:'Demo obby 3D. Gerakkan karakter dan jelajahi platform warna-warni.'},
+{id:'city',name:'Block City',desc:'Kota mini penuh warna untuk dijelajahi.',emoji:'🏙️',color:'linear-gradient(135deg,#e28a45,#bd4c72)',tag:'ROLEPLAY',players:'204',instructions:'Jelajahi kota mini 3D dengan bangunan blok.'}
+];
+let coins=Number(localStorage.getItem('zw_coins')||250),played=Number(localStorage.getItem('zw_played')||0),activeGame='island',gameScene=null,gameRenderer=null,gameCamera=null,player=null,keys={},moveX=0,moveZ=0,verticalVelocity=0,onGround=true,jumpQueued=false,joyPointer=null;
+let avatar={body:localStorage.getItem('zw_body')||'#3978e8',legs:localStorage.getItem('zw_legs')||'#26334e',head:localStorage.getItem('zw_head')||'#f0bd8a'};
+function updateCoins(){$('#coinCount').textContent=coins;$('#profileCoins').textContent=coins;localStorage.setItem('zw_coins',coins)}
+function toast(t){let el=$('#toast');el.textContent=t;el.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.style.display='none',2300)}
+window.toast=toast;
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='avatar')setTimeout(()=>drawAvatar($('#avatarCanvas')),40);if(id==='profile')setTimeout(()=>drawAvatar($('#profileCanvas')),40);if(id==='play')setTimeout(resizeGame,50);window.scrollTo(0,0)}
+window.showPage=showPage;
+document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function renderCards(target,list){$(target).innerHTML=list.map(g=>`<article class="game-card"><div class="thumb" style="background:${g.color}"><span class="tag">${g.tag}</span><span class="emoji">${g.emoji}</span></div><div class="card-info"><h4>${g.name}</h4><p>${g.desc}</p><div class="card-bottom"><span>👥 ${g.players} online</span><button class="play-small" data-launch="${g.id}">▶ Play</button></div></div></article>`).join('');$(target).querySelectorAll('[data-launch]').forEach(b=>b.addEventListener('click',()=>launchGame(b.dataset.launch)))}
+renderCards('#featuredGames',games);renderCards('#allGames',games);
+$('#searchInput').addEventListener('input',e=>{let q=e.target.value.toLowerCase();renderCards('#allGames',games.filter(g=>(g.name+' '+g.desc+' '+g.tag).toLowerCase().includes(q)));showPage('discover')});
+function makeRenderer(canvas){let r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));r.shadowMap.enabled=true;r.outputColorSpace=THREE.SRGBColorSpace;return r}
+function addLights(scene){scene.add(new THREE.HemisphereLight(0xddeaff,0x52617d,2));let d=new THREE.DirectionalLight(0xffffff,2.5);d.position.set(4,8,5);d.castShadow=true;scene.add(d)}
+function block(scene,x,y,z,sx,sy,sz,color){let m=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),new THREE.MeshStandardMaterial({color,roughness:.85}));m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;scene.add(m);return m}
+function avatarGroup(){let g=new THREE.Group();let head=block(g,0,1.65,0,.85,.85,.85,avatar.head);block(g,0,.65,0,.95,1.05,.55,avatar.body);block(g,-.62,.7,0,.35,1,.4,avatar.body);block(g,.62,.7,0,.35,1,.4,avatar.body);block(g,-.25,-.12,0,.4,.65,.45,avatar.legs);block(g,.25,-.12,0,.4,.65,.45,avatar.legs);let eyeMat=new THREE.MeshStandardMaterial({color:0x172033});for(let x of [-.19,.19]){let eye=new THREE.Mesh(new THREE.BoxGeometry(.09,.09,.04),eyeMat);eye.position.set(x,1.72,.435);g.add(eye)}return g}
+function drawAvatar(canvas){if(!canvas)return;let old=canvas._renderer;if(old){old.dispose();canvas._renderer=null}let scene=new THREE.Scene();scene.background=new THREE.Color(0x25375e);let camera=new THREE.PerspectiveCamera(35,1,.1,100);camera.position.set(3,2.4,5);camera.lookAt(0,.8,0);let renderer=makeRenderer(canvas);canvas._renderer=renderer;scene.add(new THREE.HemisphereLight(0xffffff,0x536080,2));let light=new THREE.DirectionalLight(0xffffff,2.2);light.position.set(3,6,4);scene.add(light);let a=avatarGroup();scene.add(a);function resize(){let w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();renderer.render(scene,camera)}resize();renderer.setAnimationLoop(()=>{a.rotation.y+=.005;renderer.render(scene,camera)});canvas._cleanup=()=>renderer.setAnimationLoop(null)}
+function initColorPickers(){let sets=[['bodyColors','body',['#3978e8','#e85d75','#32b98b','#9867e8','#f1a63b','#e8edf8']],['legColors','legs',['#26334e','#151923','#4d617d','#6b3f87','#a45e39']],['headColors','head',['#f0bd8a','#e7a66e','#8e583e','#f4d1ad']]];sets.forEach(([id,key,colors])=>{$('#'+id).innerHTML=colors.map(c=>`<button class="swatch ${avatar[key]===c?'selected':''}" style="background:${c}" data-color="${c}" aria-label="${c}"></button>`).join('');$('#'+id).querySelectorAll('button').forEach(b=>b.onclick=()=>{avatar[key]=b.dataset.color;$('#'+id).querySelectorAll('button').forEach(x=>x.classList.toggle('selected',x===b));drawAvatar($('#avatarCanvas'))})})}
+window.saveAvatar=()=>{Object.keys(avatar).forEach(k=>localStorage.setItem('zw_'+k,avatar[k]));toast('Avatar berhasil disimpan!');drawAvatar($('#profileCanvas'))};
+window.launchGame=(id)=>{activeGame=id;let g=games.find(x=>x.id===id);$('#playTitle').textContent=g.name;$('#gameInstructions').textContent=g.instructions;showPage('play');startGame(id);played++;localStorage.setItem('zw_played',played);$('#playedCount').textContent=played;$('#activityText').textContent='Terakhir dimainkan: '+g.name};
+function startGame(id){if(gameRenderer){gameRenderer.dispose();gameRenderer=null}let canvas=$('#gameCanvas');gameScene=new THREE.Scene();gameScene.background=new THREE.Color(id==='obby'?0x9ac9f4:id==='city'?0x9bb5d4:0x86c9ed);gameScene.fog=new THREE.Fog(gameScene.background,20,65);gameCamera=new THREE.PerspectiveCamera(65,1,.1,100);gameCamera.position.set(0,5,9);gameRenderer=makeRenderer(canvas);addLights(gameScene);
+let groundColor=id==='island'?0x36a66d:id==='obby'?0x586fba:0x737f91;block(gameScene,0,-.35,0,48,.6,48,groundColor);
+if(id==='island'){let sand=new THREE.Mesh(new THREE.CylinderGeometry(13,15,.8,48),new THREE.MeshStandardMaterial({color:0xe8cf83}));sand.position.y=-.15;gameScene.add(sand);let sea=block(gameScene,0,-.8,0,80,.1,80,0x238fc0);sea.position.y=-.82;for(let i=0;i<16;i++){let x=(Math.random()-.5)*22,z=(Math.random()-.5)*22;if(Math.abs(x)+Math.abs(z)<5)continue;let trunk=block(gameScene,x,.8,z,.35,2,.35,0x80502b);let leaf=new THREE.Mesh(new THREE.ConeGeometry(1.5,3,7),new THREE.MeshStandardMaterial({color:0x17834c}));leaf.position.set(x,2.8,z);leaf.castShadow=true;gameScene.add(leaf)}}
+if(id==='obby'){for(let i=0;i<12;i++){let x=Math.sin(i*.65)*4,z=-i*2+8;block(gameScene,x,i*.15,z,3,.5,3,[0xff6b6b,0xffc857,0x55d6be,0x6b9cff,0xc77dff][i%5])}}
+if(id==='city'){for(let i=0;i<20;i++){let x=(i%5-2)*5,z=(Math.floor(i/5)-2)*5;let h=2+Math.random()*5;block(gameScene,x,h/2,z,3,h,3,[0xf0a35e,0x6e8fd8,0x62b69a,0xb17acb][i%4])}}
+player=avatarGroup();player.position.set(0,0,0);gameScene.add(player);gameCamera.position.set(0,6,10);gameCamera.lookAt(0,1,0);resizeGame();
+let clock=new THREE.Clock();
+gameRenderer.setAnimationLoop(()=>{
+  let dt=Math.min(clock.getDelta(),.04);
+  let dx=moveX+(keys.KeyA||keys.ArrowLeft?-1:0)+(keys.KeyD||keys.ArrowRight?1:0);
+  let dz=moveZ+(keys.KeyW||keys.ArrowUp?-1:0)+(keys.KeyS||keys.ArrowDown?1:0);
+  let len=Math.hypot(dx,dz);if(len>1){dx/=len;dz/=len}
+  if(len>.08){let speed=6.2;player.position.x+=dx*speed*dt;player.position.z+=dz*speed*dt;player.rotation.y=Math.atan2(dx,dz)}
+  if(jumpQueued&&onGround){verticalVelocity=8.5;onGround=false}
+  jumpQueued=false;verticalVelocity-=22*dt;player.position.y+=verticalVelocity*dt;
+  if(player.position.y<=0){player.position.y=0;verticalVelocity=0;onGround=true}
+  player.position.x=THREE.MathUtils.clamp(player.position.x,-21,21);
+  player.position.z=THREE.MathUtils.clamp(player.position.z,-21,21);
+  let behind=new THREE.Vector3(-Math.sin(player.rotation.y)*8,5,Math.cos(player.rotation.y)*8);
+  let target=new THREE.Vector3(player.position.x+behind.x,player.position.y+behind.y,player.position.z+behind.z);
+  gameCamera.position.lerp(target,.12);gameCamera.lookAt(player.position.x,player.position.y+1.1,player.position.z);
+  gameRenderer.render(gameScene,gameCamera)
+})}
+function resizeGame(){if(!gameRenderer||!gameCamera)return;let c=$('#gameCanvas'),w=c.clientWidth,h=c.clientHeight;gameRenderer.setSize(w,h,false);gameCamera.aspect=w/h;gameCamera.updateProjectionMatrix()}
+window.addEventListener('resize',()=>{resizeGame()});
+window.addEventListener('keydown',e=>{keys[e.code]=true;if(e.code==='Space'){e.preventDefault();jumpQueued=true}});
+window.addEventListener('keyup',e=>{keys[e.code]=false});
+$('#jumpBtn').addEventListener('pointerdown',e=>{e.preventDefault();jumpQueued=true});
+const joy=$('#joystick'),knob=$('#joyKnob');
+function updateJoystick(e){let r=joy.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,dx=e.clientX-cx,dy=e.clientY-cy,max=34,len=Math.hypot(dx,dy);if(len>max){dx=dx/len*max;dy=dy/len*max}knob.style.transform=`translate(${dx}px,${dy}px)`;moveX=dx/max;moveZ=dy/max}
+joy.addEventListener('pointerdown',e=>{e.preventDefault();joyPointer=e.pointerId;joy.setPointerCapture(e.pointerId);updateJoystick(e)});
+joy.addEventListener('pointermove',e=>{if(e.pointerId===joyPointer)updateJoystick(e)});
+function stopJoy(e){if(e.pointerId!==joyPointer)return;joyPointer=null;moveX=0;moveZ=0;knob.style.transform='translate(0,0)'}
+joy.addEventListener('pointerup',stopJoy);joy.addEventListener('pointercancel',stopJoy);
+let heroScene=new THREE.Scene();heroScene.background=null;let heroCam=new THREE.PerspectiveCamera(35,1,.1,100);heroCam.position.set(4,3,6);heroCam.lookAt(0,1,0);let heroRenderer=makeRenderer($('#heroCanvas'));heroScene.add(new THREE.HemisphereLight(0xffffff,0x64718d,2));let hl=new THREE.DirectionalLight(0xffffff,2);hl.position.set(3,7,5);heroScene.add(hl);let island=block(heroScene,0,-.2,0,3.8,.5,3.8,0x46a878);for(let i=0;i<5;i++){let t=block(heroScene,(i-2)*.65,.65,(i%2)*.8,.16,1.5,.16,0x80502b);let l=new THREE.Mesh(new THREE.ConeGeometry(.65,1.5,7),new THREE.MeshStandardMaterial({color:0x1b9a60}));l.position.set((i-2)*.65,1.9,(i%2)*.8);heroScene.add(l)}let heroChar=avatarGroup();heroChar.position.set(0,.1,0);heroScene.add(heroChar);
+function resizeHero(){let c=$('#heroCanvas'),w=c.clientWidth,h=c.clientHeight;if(!w||!h)return;heroRenderer.setSize(w,h,false);heroCam.aspect=w/h;heroCam.updateProjectionMatrix()}window.addEventListener('resize',resizeHero);resizeHero();heroRenderer.setAnimationLoop(()=>{heroChar.rotation.y+=.004;heroRenderer.render(heroScene,heroCam)});
+initColorPickers();updateCoins();$('#playedCount').textContent=played;$('#joinDate').textContent=localStorage.getItem('zw_join')||new Date().toLocaleDateString('id-ID');if(!localStorage.getItem('zw_join'))localStorage.setItem('zw_join',$('#joinDate').textContent);
+drawAvatar($('#avatarCanvas'));drawAvatar($('#profileCanvas'));
+</script>
+
+<script>
+/* Akun tahap prototipe: tersimpan di browser/perangkat ini, belum lintas perangkat. */
+const ZW_ACCOUNT_KEY='zenox_world_account_v1';
+function authShow(id){document.querySelectorAll('.auth-screen').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.auth-error').forEach(e=>{e.style.display='none';e.textContent=''});}
+function authError(id,msg){const e=document.getElementById(id);e.textContent=msg;e.style.display='block';}
+function getAccount(){try{return JSON.parse(localStorage.getItem(ZW_ACCOUNT_KEY)||'null')}catch(e){return null}}
+async function hashPassword(password,saltHex){
+ const enc=new TextEncoder();const salt=saltHex?Uint8Array.from(saltHex.match(/.{1,2}/g).map(x=>parseInt(x,16))):crypto.getRandomValues(new Uint8Array(16));
+ const key=await crypto.subtle.importKey('raw',enc.encode(password),'PBKDF2',false,['deriveBits']);
+ const bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt,iterations:150000,hash:'SHA-256'},key,256);
+ return {hash:Array.from(new Uint8Array(bits)).map(b=>b.toString(16).padStart(2,'0')).join(''),salt:Array.from(salt).map(b=>b.toString(16).padStart(2,'0')).join('')};
+}
+async function createLocalAccount(){
+ const dob=document.getElementById('signupDob').value,u=document.getElementById('signupUsername').value.trim(),pw=document.getElementById('signupPassword').value,cf=document.getElementById('signupConfirm').value;
+ if(!dob||!u||!pw||!cf)return authError('signupError','Lengkapi semua kolom wajib.');
+ const birth=new Date(dob+'T00:00:00');if(Number.isNaN(birth.getTime())||birth>new Date())return authError('signupError','Tanggal lahir tidak valid.');
+ if(!/^[A-Za-z0-9_]{3,20}$/.test(u))return authError('signupError','Nama pengguna 3–20 karakter; gunakan huruf, angka, atau garis bawah.');
+ if(pw.length<8)return authError('signupError','Kata sandi minimal 8 karakter.');
+ if(pw!==cf)return authError('signupError','Konfirmasi kata sandi tidak sama.');
+ if(!document.getElementById('signupAgree').checked)return authError('signupError','Centang persetujuan untuk melanjutkan.');
+ if(getAccount())return authError('signupError','Sudah ada akun lokal di browser ini. Silakan masuk.');
+ if(!window.crypto?.subtle)return authError('signupError','Browser tidak mendukung fitur keamanan akun.');
+ const sec=await hashPassword(pw);const account={username:u,gender:document.getElementById('signupGender').value,passwordHash:sec.hash,passwordSalt:sec.salt,createdAt:new Date().toISOString(),birthYear:birth.getFullYear()};
+ localStorage.setItem(ZW_ACCOUNT_KEY,JSON.stringify(account));localStorage.setItem('zw_session_user',u);finishAuth(u);
+}
+async function loginLocalAccount(){
+ const u=document.getElementById('loginUsername').value.trim(),pw=document.getElementById('loginPassword').value,a=getAccount();
+ if(!u||!pw)return authError('loginError','Masukkan nama pengguna dan kata sandi.');
+ if(!a||a.username.toLowerCase()!==u.toLowerCase())return authError('loginError','Akun tidak ditemukan di browser/perangkat ini.');
+ const sec=await hashPassword(pw,a.passwordSalt);if(sec.hash!==a.passwordHash)return authError('loginError','Kata sandi salah.');
+ localStorage.setItem('zw_session_user',a.username);finishAuth(a.username);
+}
+function finishAuth(u){
+ document.getElementById('authGate').style.display='none';
+ document.getElementById('profileUsername').textContent=u;document.getElementById('homeUsername').textContent=u;document.getElementById('topAvatar').textContent=u.charAt(0).toUpperCase();
+ const j=localStorage.getItem('zw_join')||new Date().toLocaleDateString('id-ID');localStorage.setItem('zw_join',j);document.getElementById('joinDate').textContent=j;
+}
+function signOutLocal(){localStorage.removeItem('zw_session_user');document.getElementById('authGate').style.display='flex';authShow('authWelcome');}
+window.authShow=authShow;window.createLocalAccount=createLocalAccount;window.loginLocalAccount=loginLocalAccount;window.signOutLocal=signOutLocal;
+document.addEventListener('DOMContentLoaded',()=>{const a=getAccount(),s=localStorage.getItem('zw_session_user');if(a&&s&&a.username===s)finishAuth(s);else document.getElementById('authGate').style.display='flex';});
+</script>
+\n</body>
+</html>
